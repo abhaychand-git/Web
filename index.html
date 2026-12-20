@@ -1,13 +1,61 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>For Sam</title>
+
+    <style>
+        .heading {
+            background-color: rgb(255, 255, 255);
+            color: rgb(255, 192, 203);
+            text-align: center;
+            padding: 20px;
+        }
+
+        #video {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            background-color: rgb(255, 255, 255);
+            color: rgb(255, 192, 203);
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
 </head>
+
 <body>
-    <script src="script.js"></script>
-    <h1>Itne Paise Me Aisa Hi Game Banega!!</h1>
-    
+
+    <div class="heading">
+        <h1>With Love, For Sam ;)</h1>
+        <h3>Itne Paise Me Itna Hi Milega!!</h3>
+    </div>
+
+    <div id="video">
+        <button onclick="playVideo()">Play Video</button>
+    </div>
+
+    <script>
+        function playVideo() {
+            document.getElementById("video").innerHTML = `
+                <iframe
+                    width="1059"
+                    height="595"
+                    src="https://www.youtube.com/embed/XrRM0Wa9Im8?autoplay=1&start=20&loop=1&playlist=XrRM0Wa9Im8"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen>
+                </iframe>
+            `;
+        }
+    </script>
+
 </body>
 </html>
+```
